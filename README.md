@@ -5,11 +5,11 @@
     <br>
     Isolux Theme
     <br><br>
-    <a href="https://open-vsx.org/extension/xulbux/theme-isolux"><img src="https://svg.xul.is/badge/ovsx/xulbux/theme-isolux/v?color=indigo" /></a>
-    <a href="https://open-vsx.org/extension/xulbux/theme-isolux"><img src="https://svg.xul.is/badge/ovsx/xulbux/theme-isolux/dt?color=indigo" /></a>
-    <a href="https://github.com/xulbux/vscode-theme-isolux/blob/main/LICENSE"><img src="https://svg.xul.is/badge/License/MIT*?variant=3&color=neutral&icon=scale" /></a>
-    <a href="https://github.com/xulbux/vscode-theme-isolux/commits"><img src="https://svg.xul.is/badge/gh/xulbux/vscode-theme-isolux/commit?variant=3&color=neutral"/></a>
-    <a href="https://github.com/sponsors/xulbux"><img src="https://svg.xul.is/badge/Sponsor?variant=2&color=rose&icon=heart&anim=pulse"/></a>
+    <a href="https://open-vsx.org/extension/xulbux/theme-isolux"><img src="https://svg.nx.fo/badge/ovsx/xulbux/theme-isolux/v?color=indigo" /></a>
+    <a href="https://open-vsx.org/extension/xulbux/theme-isolux"><img src="https://svg.nx.fo/badge/ovsx/xulbux/theme-isolux/dt?color=indigo" /></a>
+    <a href="https://github.com/xulbux/vscode-theme-isolux/blob/main/LICENSE"><img src="https://svg.nx.fo/badge/License/MIT*?variant=3&color=neutral&icon=scale" /></a>
+    <a href="https://github.com/xulbux/vscode-theme-isolux/commits"><img src="https://svg.nx.fo/badge/gh/xulbux/vscode-theme-isolux/commit?variant=3&color=neutral"/></a>
+    <a href="https://github.com/sponsors/xulbux"><img src="https://svg.nx.fo/badge/Sponsor?variant=2&color=rose&icon=heart&anim=pulse"/></a>
   </h1>
   <h3>Calm dark and light themes with clear, semantic syntax colors.</h3>
   <br><br>
@@ -25,7 +25,7 @@ Every color family is derived from a base color with **the same perceived bright
 <br>
 <br>
 
-## <a href="#installation"><img src="https://svg.xul.is/icon/package?size=32&stroke=2" align="left" /></a>Installation
+## <a href="#installation"><img src="https://svg.nx.fo/icon/package?size=32&stroke=2" align="left" /></a>Installation
 
 Search for **Isolux Theme** in the VS Code extensions panel, or install via the command line:
 
@@ -35,7 +35,7 @@ ext install xulbux.theme-isolux
 
 <br>
 
-## <a href="#features"><img src="https://svg.xul.is/icon/zap?size=32&stroke=2" align="left" /></a>Features
+## <a href="#features"><img src="https://svg.nx.fo/icon/zap?size=32&stroke=2" align="left" /></a>Features
 
 | Feature | Description |
 | :------ | :---------- |
@@ -48,7 +48,7 @@ ext install xulbux.theme-isolux
 
 <br>
 
-## <a href="#configuration"><img src="https://svg.xul.is/icon/settings?size=32&stroke=2" align="left" /></a>Configuration
+## <a href="#configuration"><img src="https://svg.nx.fo/icon/settings?size=32&stroke=2" align="left" /></a>Configuration
 
 1.  Open the command input by pressing <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or the <kbd>F1</kbd> key.
 
@@ -59,7 +59,7 @@ ext install xulbux.theme-isolux
 <br>
 <br>
 
-## <a href="#recommended-settings"><img src="https://svg.xul.is/icon/sliders-horizontal?size=32&stroke=2" align="left" /></a>Recommended Settings
+## <a href="#recommended-settings"><img src="https://svg.nx.fo/icon/sliders-horizontal?size=32&stroke=2" align="left" /></a>Recommended Settings
 
 For the best experience with Isolux, it's highly recommended to add the following options to your user's `settings.json`:
 
@@ -79,7 +79,7 @@ For the best experience with Isolux, it's highly recommended to add the followin
 
 <br>
 
-## <a href="#previews"><img src="https://svg.xul.is/icon/circle-fading-play?size=32&stroke=2" align="left" /></a>Previews
+## <a href="#previews"><img src="https://svg.nx.fo/icon/circle-fading-play?size=32&stroke=2" align="left" /></a>Previews
 
 ### Isolux Pro
 
@@ -91,7 +91,7 @@ For the best experience with Isolux, it's highly recommended to add the followin
 
 ## Enjoying this theme?&numsp;Have suggestions?
 
-Please consider giving a [![star](https://svg.xul.is/icon/star?size=20&anim=shake)](https://github.com/xulbux/vscode-theme-isolux) on [**GitHub**](https://github.com/xulbux/vscode-theme-isolux) or leaving a review on [**Open VSX**](https://open-vsx.org/extension/xulbux/theme-isolux) or the [**Visual Studio Marketplace**](https://marketplace.visualstudio.com/items?itemName=xulbux.theme-isolux).
+Please consider giving a [![star](https://svg.nx.fo/icon/star?size=20&anim=shake)](https://github.com/xulbux/vscode-theme-isolux) on [**GitHub**](https://github.com/xulbux/vscode-theme-isolux) or leaving a review on [**Open VSX**](https://open-vsx.org/extension/xulbux/theme-isolux) or the [**Visual Studio Marketplace**](https://marketplace.visualstudio.com/items?itemName=xulbux.theme-isolux).
 
 <br>
 <br>
