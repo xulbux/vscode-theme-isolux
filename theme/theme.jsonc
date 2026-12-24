@@ -462,7 +462,7 @@
     "minimap.errorHighlight": "ui.error",
     "minimap.findMatchHighlight": "ui.match",
     "minimap.foregroundOpacity": "ui.opacity.minimap",
-    "minimap.infoHighlight": "ui.info.ruler",
+    "minimap.infoHighlight": "ui.info.minimap",
     "minimap.selectionHighlight": "ui.selection.muted",
     "minimap.selectionOccurrenceHighlight": "ui.highlight.occurrence",
     "minimap.warningHighlight": "ui.warning",

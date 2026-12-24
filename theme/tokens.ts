@@ -244,6 +244,7 @@ export function isoluxPro() {
         faint: alpha(info, 0.05),
         subtle: alpha(info, 0.1),
         ruler: alpha(info, 0.25),
+        minimap: alpha(info, 0.5),
       },
       success: {
         DEFAULT: success,
