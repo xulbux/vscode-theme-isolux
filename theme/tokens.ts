@@ -243,6 +243,7 @@ export function isoluxPro() {
         background: raised,
         faint: alpha(info, 0.05),
         subtle: alpha(info, 0.1),
+        ruler: alpha(info, 0.25),
       },
       success: {
         DEFAULT: success,

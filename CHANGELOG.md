@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 -   Darken and saturate dark terminal ANSI colors so normal and bright variants stay vibrant instead of looking washed out.
+-   Lower the opacity of info highlights in the editor overview ruler (scrollbar) and minimap so warnings stand out clearly among info markers.
 
 ### Fixed
 
